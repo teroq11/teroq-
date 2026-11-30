@@ -1,0 +1,9 @@
+{
+  "name": "bot-dashboard",
+  "private": true,
+  "dependencies": {
+    "cookie-session": "^2.1.0",
+    "express": "^4.19.2",
+    "mongodb": "^6.0.0"
+  }
+}
