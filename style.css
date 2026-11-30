@@ -1,0 +1,31 @@
+:root { --bg:#f4f5f7; --card:#fff; --text:#1f2328; --muted:#6b7280; --accent:#5865f2; --border:#e5e7eb; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg:#1e1f22; --card:#2b2d31; --text:#f2f3f5; --muted:#b5bac1; --border:#3f4147; }
+}
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--bg); color:var(--text); }
+header { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 16px; background:var(--card); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+header h1 { font-size:18px; margin:0; }
+#user { display:flex; align-items:center; gap:8px; font-size:14px; }
+#user img { width:24px; height:24px; border-radius:50%; }
+main { max-width:900px; margin:0 auto; padding:16px; }
+h2 { margin:16px 0; }
+a { color:var(--accent); }
+.card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:14px; }
+.center { text-align:center; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(200px, 1fr)); gap:12px; }
+.server { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--text); font-weight:600; }
+.server img { width:40px; height:40px; border-radius:50%; }
+label { display:block; margin:8px 0; font-size:14px; }
+select, input, textarea { width:100%; margin-top:4px; padding:8px; border-radius:6px; border:1px solid var(--border); background:var(--bg); color:var(--text); font:inherit; }
+form + form { margin-top:14px; border-top:1px solid var(--border); padding-top:14px; }
+.row { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+button, .btn { background:var(--accent); color:#fff; border:0; border-radius:6px; padding:8px 14px; font:inherit; cursor:pointer; text-decoration:none; display:inline-block; }
+button.ghost { background:transparent; color:var(--text); border:1px solid var(--border); }
+table { width:100%; border-collapse:collapse; font-size:14px; margin-bottom:12px; }
+th, td { text-align:left; padding:8px; border-bottom:1px solid var(--border); vertical-align:top; }
+small { color:var(--muted); }
+.toast { position:fixed; bottom:16px; left:50%; transform:translateX(-50%); padding:10px 16px; border-radius:8px; color:#fff; font-size:14px; }
+.toast.ok { background:#16a34a; }
+.toast.err { background:#dc2626; }
+.error { color:#dc2626; }
